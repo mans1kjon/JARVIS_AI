@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">JARVIS AI</string>
+    <string name="status_online">JARVIS ONLINE</string>
+    <string name="cd_jarvis_core">JARVIS AI animated core</string>
+    <string name="cd_microphone">Voice input</string>
+    <string name="cd_send">Send message</string>
+    <string name="cd_stop">Stop</string>
+    <string name="cd_settings">Settings</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_clear_history">Clear conversation history</string>
+    <string name="cd_copy_message">Copy message</string>
+    <string name="cd_speak_message">Speak message</string>
+    <string name="cd_toggle_audio">Toggle voice replies</string>
+</resources>

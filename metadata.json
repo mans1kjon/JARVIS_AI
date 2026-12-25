@@ -1,0 +1,6 @@
+{
+  "name": "JARVIS AI",
+  "description": "A futuristic native Android AI assistant powered by Gemini with animated cyan core, voice recognition, text-to-speech, and English/Russian support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
